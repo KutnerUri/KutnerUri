@@ -8,3 +8,5 @@ Previously:
 - **WalkMe**: the player runtime injected into customers' web apps
 
 [nefzen.dev](https://nefzen.dev) · [LinkedIn](https://www.linkedin.com/in/kutner-works) · [Medium](https://medium.com/@urikutner)
+
+Templates I use: [task file](templates/task.template.md)
